@@ -1,0 +1,1 @@
+# Gemini-CLI-auto-setup-termux
